@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ninoshka García · Shopify Partner · Tiendas Shopify para negocios latinos</title>
+<meta name="description" content="Te armo tu tienda Shopify lista en 7 días, en español y con costos claros desde el principio. Kissimmee, Florida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+
+:root{
+  --cream:#FBF6EE;
+  --cream-2:#F4EBDD;
+  --sand:#EBDFCC;
+  --ink:#2A1E1A;
+  --ink-soft:#5B4A42;
+  --terra:#B9502F;
+  --terra-dark:#9A3F23;
+  --terra-soft:#F6E1D6;
+  --green:#1E3B31;
+  --green-2:#2C5244;
+  --gold:#D9A441;
+  --gold-soft:#F5E6C4;
+  --line:rgba(42,30,26,.12);
+  --white:#FFFDF9;
+  --wa:#25D366;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Manrope',system-ui,-apple-system,sans-serif;
+  --r:22px;
+  --shadow:0 18px 50px -24px rgba(42,30,26,.35);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:16px;line-height:1.6;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.015em;margin:0;font-variation-settings:'SOFT' 40,'opsz' 72}
+h1 em,h2 em{font-style:italic;color:var(--terra);font-weight:450}
+p{margin:0}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold);border-radius:2px}
+.sec-head{max-width:640px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(2rem,5.2vw,3.1rem);margin:12px 0 14px}
+.sec-head p{color:var(--ink-soft);font-size:1.05rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:1.5px solid transparent;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;max-width:100%;text-align:center;line-height:1.25}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--terra);color:#fff;box-shadow:0 12px 26px -12px rgba(185,80,47,.7)}
+.btn-primary:hover{background:var(--terra-dark)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-wa{background:var(--green);color:#fff}
+.btn-wa:hover{background:var(--green-2)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand .mark{width:38px;height:38px;flex:none;border-radius:12px;background:var(--green);color:var(--gold);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.05rem;letter-spacing:-.03em}
+.brand .txt{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.brand .txt b{font-family:var(--serif);font-weight:550;font-size:1.12rem;white-space:nowrap}
+.brand .txt small{font-size:.7rem;color:var(--ink-soft);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.nav{display:none;gap:26px;align-items:center}
+.nav a{text-decoration:none;font-size:.95rem;font-weight:600;color:var(--ink-soft)}
+.nav a:hover{color:var(--terra)}
+.hdr .btn{padding:10px 18px;font-size:.9rem}
+.hdr-cta{display:none}
+
+/* Hero */
+.hero{position:relative;padding:48px 0 64px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -20% -40% 40%;height:520px;background:radial-gradient(closest-side,rgba(217,164,65,.22),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;gap:44px;align-items:center;position:relative}
+.kicker{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:700;color:var(--ink)}
+.kicker .dot{width:8px;height:8px;border-radius:50%;background:var(--terra);flex:none}
+.partner{margin:14px 0 0;font-size:.9rem;font-weight:700;color:var(--ink-soft);letter-spacing:.01em}
+.partner a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.email-line{margin-top:16px;font-size:1rem;font-weight:700}
+.email-line a{color:#fff;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.hero h1{font-size:clamp(2.35rem,7.4vw,4.3rem);margin:20px 0 18px}
+.hero h1 .name{display:block;width:max-content;max-width:100%;font-family:var(--sans);font-size:.82rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+.lead strong{color:var(--ink);font-weight:800}
+.lead{font-size:clamp(1.05rem,2.2vw,1.22rem);color:var(--ink-soft);max-width:540px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-cta .btn{flex:1 1 auto}
+.pills{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;padding:0;list-style:none;color:var(--ink-soft);font-size:.93rem;font-weight:600}
+.pills li{display:flex;align-items:center;gap:8px}
+.pills li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+
+/* Hero visual: storefront mockup */
+.visual{position:relative;padding:10px 6px 0;display:flex;flex-wrap:wrap;gap:10px}
+.visual .device{flex:1 1 100%}
+.device{background:var(--white);border-radius:26px;box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden;max-width:460px;margin:0 auto}
+.device .bar{display:flex;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid var(--line);background:#FBF8F3}
+.device .bar i{width:9px;height:9px;border-radius:50%;background:var(--sand);display:block}
+.device .bar span{margin-left:10px;flex:1;height:22px;border-radius:999px;background:var(--cream-2);font-size:.7rem;color:var(--ink-soft);display:flex;align-items:center;padding:0 12px;min-width:0;overflow:hidden;white-space:nowrap}
+.store-hero{margin:14px;border-radius:18px;background:linear-gradient(135deg,var(--green),#31594A 60%,#3E6B57);color:#fff;padding:26px 22px 24px;position:relative;overflow:hidden}
+.store-hero::after{content:"";position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.55),transparent 70%)}
+.store-hero small{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700;position:relative}
+.store-hero strong{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(1.35rem,3.6vw,1.8rem);line-height:1.1;margin:8px 0 14px;position:relative}
+.store-hero .mini-btn{display:inline-block;background:var(--gold);color:var(--green);font-weight:800;font-size:.72rem;padding:7px 14px;border-radius:999px;position:relative}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 14px 16px}
+.prod{min-width:0}
+.prod .img{aspect-ratio:1/1;border-radius:14px;position:relative;overflow:hidden}
+.p1{background:linear-gradient(160deg,#F1D7B5,#DFAE78)}
+.p2{background:linear-gradient(160deg,#E9CFC5,#C98F7B)}
+.p3{background:linear-gradient(160deg,#D9DFC8,#9FB08A)}
+.prod .img::after{content:"";position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);width:46%;height:46%;border-radius:50% 50% 44% 44%;background:rgba(255,253,249,.55)}
+.p2 .img::after{border-radius:40% 40% 50% 50% / 30% 30% 70% 70%;width:40%;height:56%}
+.p3 .img::after{border-radius:60% 40% 55% 45%;width:50%;height:40%}
+.prod b{display:block;font-size:.72rem;margin-top:7px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prod span{font-size:.7rem;color:var(--ink-soft)}
+.float-card{position:static;flex:1 1 100%;justify-content:flex-start;background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:12px 14px;display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700}
+.float-card .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
+.float-card small{display:block;font-weight:600;color:var(--ink-soft);font-size:.72rem}
+.fc-lang{left:-2px;bottom:4px}
+.fc-lang .ic{background:var(--gold-soft);color:#8A6416}
+.fc-days{right:-2px;top:-6px}
+.fc-days .ic{background:var(--terra-soft);color:var(--terra)}
+
+/* Servicios */
+.servicios{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svc-grid{display:grid;gap:16px}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--terra-soft);color:var(--terra);display:grid;place-items:center;margin-bottom:18px}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:1.35rem;margin-bottom:8px}
+.card p{color:var(--ink-soft);font-size:.97rem}
+
+/* Cómo funciona */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:step}
+.step{position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px 24px 78px;counter-increment:step}
+.step::before{content:counter(step);position:absolute;left:22px;top:22px;width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:1.2rem;font-weight:600}
+.step h3{font-size:1.25rem;margin-bottom:6px}
+.step p{color:var(--ink-soft);font-size:.96rem}
+
+/* Precios */
+.precios{background:var(--green);color:#fff;position:relative;overflow:hidden}
+.precios::before{content:"";position:absolute;left:-160px;top:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.28),transparent 70%)}
+.precios .eyebrow{color:var(--gold)}
+.precios .sec-head p{color:rgba(255,255,255,.78)}
+.price-grid{display:grid;gap:18px;position:relative}
+.price{border-radius:26px;padding:30px 26px;background:var(--white);color:var(--ink);position:relative}
+.price.main{box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.price .tag{display:inline-block;align-self:flex-start;background:var(--terra-soft);color:var(--terra-dark);font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.price h3{font-size:1.6rem;margin-bottom:6px}
+.price .sub{color:var(--ink-soft);font-size:.95rem}
+.amount{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 8px;margin:20px 0 6px}
+.amount b{font-family:var(--serif);font-weight:500;font-size:clamp(3rem,9vw,4rem);line-height:1;letter-spacing:-.03em}
+.amount span{color:var(--ink-soft);font-weight:600}
+.pay-split{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:700;color:var(--green);background:#E6EEE9;padding:7px 12px;border-radius:10px;margin-top:8px}
+.checks{list-style:none;margin:22px 0 26px;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:11px}
+.checks li{display:flex;gap:11px;align-items:flex-start;font-size:.98rem}
+.checks li svg{width:20px;height:20px;flex:none;margin-top:2px;color:var(--terra)}
+.price .btn{width:100%}
+.price.alt{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:#fff;display:flex;flex-direction:column}
+.price.alt .sub{color:rgba(255,255,255,.75)}
+.price.alt .tag{background:rgba(217,164,65,.18);color:var(--gold)}
+.price.alt .amount span{color:rgba(255,255,255,.75)}
+.price.alt .checks{border-top-color:rgba(255,255,255,.16)}
+.price.alt .checks li svg{color:var(--gold)}
+.price.alt .btn{border-color:rgba(255,255,255,.35);color:#fff;margin-top:auto}
+
+/* Costos claros */
+.costos-box{display:grid;gap:26px;background:var(--gold-soft);border-radius:28px;padding:32px 24px;border:1px solid rgba(217,164,65,.35)}
+.costos-box h2{font-size:clamp(1.9rem,5vw,2.8rem);margin:12px 0 12px}
+.costos-box .intro{color:#5A4522;font-size:1.02rem}
+.cost-list{background:var(--white);border-radius:20px;overflow:hidden;box-shadow:0 14px 40px -26px rgba(42,30,26,.4)}
+.cost-row{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:18px 20px;align-items:center}
+.cost-row + .cost-row{border-top:1px dashed rgba(42,30,26,.18)}
+.cost-row b{font-size:1rem}
+.cost-row small{grid-column:1;color:var(--ink-soft);font-size:.86rem}
+.cost-row .val{grid-column:2;grid-row:1 / span 2;font-family:var(--serif);font-size:1.45rem;font-weight:550;text-align:right;white-space:nowrap}
+.cost-row .val small{display:block;font-family:var(--sans);font-weight:600;font-size:.78rem;color:var(--ink-soft)}
+.cost-note{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:.92rem;color:#5A4522}
+.cost-note svg{flex:none;width:20px;height:20px;margin-top:2px}
+
+/* Portafolio */
+.pf-grid{display:grid;gap:18px}
+.pf{border-radius:var(--r);overflow:hidden;border:1px dashed rgba(42,30,26,.28);background:var(--white)}
+.pf .thumb{aspect-ratio:4/3;position:relative;display:grid;place-items:center}
+.t1{background:linear-gradient(145deg,#F3E2CC,#E6C39C)}
+.t2{background:linear-gradient(145deg,#E7D6CF,#D2AFA2)}
+.t3{background:linear-gradient(145deg,#DDE3D2,#B7C4A4)}
+/* mini storefront wireframe inside portfolio placeholders */
+.mini{width:62%;max-width:260px;background:var(--white);border-radius:14px;box-shadow:0 18px 36px -20px rgba(42,30,26,.45);padding:10px;margin-top:26px}
+.mini-top{height:8px;width:34%;border-radius:99px;background:var(--sand);margin:2px 2px 8px}
+.mini-hero{height:64px;border-radius:9px;background:linear-gradient(135deg,var(--green),#3E6B57);position:relative}
+.mini-hero::after{content:"";position:absolute;left:10px;bottom:10px;width:36%;height:8px;border-radius:99px;background:var(--gold)}
+.mini-row{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:8px}
+.mini-row i{display:block;aspect-ratio:1/1;border-radius:7px;background:var(--cream-2)}
+.t2 .mini-row i{background:#F1E3DD}
+.t3 .mini-row i{background:#E6EBDD}
+.badge{position:absolute;top:14px;left:14px;background:var(--ink);color:var(--cream);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.pf .cap{padding:16px 18px 18px}
+.pf .cap b{display:block;font-family:var(--serif);font-weight:550;font-size:1.15rem}
+.pf .cap span{color:var(--ink-soft);font-size:.9rem}
+
+/* Sobre mí */
+.sobre{background:var(--cream-2)}
+.sobre-grid{display:grid;gap:32px;align-items:center}
+.portrait{position:relative;max-width:360px;width:100%;margin:0 auto}
+.portrait .frame{aspect-ratio:4/5;border-radius:180px 180px 28px 28px;background:linear-gradient(160deg,var(--green),#3B6654);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;border:6px solid var(--white);box-shadow:var(--shadow);text-align:center;padding:20px}
+.portrait .frame .ini{font-family:var(--serif);font-style:italic;font-size:4.4rem;line-height:1;color:var(--gold)}
+.portrait .frame small{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75);font-weight:700}
+.portrait .seal{position:absolute;right:-4px;bottom:26px;width:92px;height:92px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;text-align:center;font-size:.72rem;font-weight:800;line-height:1.2;border:5px solid var(--cream-2);padding:8px}
+.sobre h2{font-size:clamp(2rem,5.2vw,3rem);margin:12px 0 16px}
+.sobre p{color:var(--ink-soft);font-size:1.05rem}
+.sobre p + p{margin-top:14px}
+.sign{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--terra);margin-top:22px}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:820px}
+details{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 20px;font-weight:700;font-size:1.02rem}
+summary::-webkit-details-marker{display:none}
+summary .plus{flex:none;width:30px;height:30px;border-radius:50%;background:var(--cream-2);display:grid;place-items:center;transition:transform .2s ease}
+summary .plus svg{width:14px;height:14px}
+details[open] summary .plus{transform:rotate(45deg);background:var(--terra-soft);color:var(--terra)}
+details .ans{padding:0 20px 20px;color:var(--ink-soft)}
+
+/* Contacto */
+.contacto{padding-top:0}
+.cta-box{background:var(--terra);color:#fff;border-radius:30px;padding:44px 24px;text-align:center;position:relative;overflow:hidden}
+.cta-box::before,.cta-box::after{content:"";position:absolute;border-radius:50%;border:1.5px solid rgba(255,255,255,.18)}
+.cta-box::before{width:260px;height:260px;left:-120px;top:-120px}
+.cta-box::after{width:340px;height:340px;right:-170px;bottom:-190px}
+.cta-box > *{position:relative}
+.cta-box h2{font-size:clamp(2rem,5.6vw,3.2rem);margin-bottom:14px}
+.cta-box p{color:rgba(255,255,255,.88);max-width:520px;margin:0 auto 26px;font-size:1.05rem}
+.cta-box .btn{background:#fff;color:var(--green);font-size:1.05rem;padding:16px 28px}
+.cta-box .btn svg{color:var(--terra)}
+.cta-box .meta{margin-top:20px;font-size:.9rem;color:rgba(255,255,255,.8)}
+
+/* Footer */
+footer{padding:34px 0 40px;border-top:1px solid var(--line)}
+.foot{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.foot .links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.92rem;font-weight:600;color:var(--ink-soft)}
+.foot .links a{text-decoration:none}
+.foot small{color:var(--ink-soft);font-size:.84rem}
+
+
+@media (min-width:640px){
+  .wrap{padding:0 28px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .pf-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-cta .btn{flex:0 0 auto}
+  .hdr-cta{display:inline-flex}
+}
+@media (min-width:960px){
+  .visual{display:block;padding:44px 30px 52px}
+  .fc-days{position:absolute;right:-2px;top:4px}
+  .fc-lang{position:static;flex:0 0 auto;margin-left:auto}
+  section{padding:100px 0}
+  .nav{display:flex}
+  .hero{padding:80px 0 100px}
+  .hero-grid{grid-template-columns:1.08fr .92fr;gap:56px}
+  .visual{display:flex;flex-wrap:wrap;gap:12px;padding:46px 10px 0 26px}
+  .visual .device{flex:1 1 100%}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .step{padding:86px 22px 26px}
+  .step::before{top:24px;left:22px}
+  .price-grid{grid-template-columns:1.35fr 1fr;align-items:stretch}
+  .costos-box{grid-template-columns:1fr 1fr;align-items:center;padding:56px;gap:56px}
+  .sobre-grid{grid-template-columns:.8fr 1.2fr;gap:72px}
+  .foot{flex-direction:row;justify-content:space-between;align-items:center}
+  .cta-box{padding:76px 48px}
+}
+</style>
+</head>
+<body>
+
+<!-- Íconos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+</defs></svg>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Ninoshka García, inicio">
+      <span class="mark">n</span>
+      <span class="txt"><b>Ninoshka García</b><small>nojk · Shopify Partner</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#precios">Precios</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-wa hdr-cta" href="mailto:nojkllc@gmail.com?subject=Quiero%20mi%20tienda%20Shopify">
+      <svg><use href="#i-mail"/></svg>Escríbeme
+    </a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker"><span class="dot"></span>Kissimmee, Florida · Atención en español</span>
+      <p class="partner"><a href="https://www.shopify.com" target="_blank" rel="noopener">Shopify</a> Partner · Diseño y configuración de tiendas Shopify</p>
+      <h1><span class="name">Ninoshka García</span>Tiendas Shopify <em>para negocios latinos</em></h1>
+      <p class="lead"><strong>Tu tienda online, lista en 7 días y sin sorpresas.</strong> Te monto tu tienda en Shopify completa: diseño del tema, productos y colecciones, pagos, envíos, páginas y políticas. Te explico cada costo desde el principio y te acompaño en español.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:nojkllc@gmail.com?subject=Quiero%20mi%20tienda%20Shopify"><svg><use href="#i-mail"/></svg>Quiero mi tienda</a>
+        <a class="btn btn-ghost" href="#precios">Ver precios</a>
+      </div>
+      <ul class="pills">
+        <li>Lista en 7 días</li>
+        <li>50% para empezar</li>
+        <li>Costos claros</li>
+      </ul>
+    </div>
+
+    <div class="visual" aria-hidden="true">
+      <div class="device">
+        <div class="bar"><i></i><i></i><i></i><span>tutienda.com</span></div>
+        <div class="store-hero">
+          <small>Nueva colección</small>
+          <strong>Hecho con cariño, para tu gente</strong>
+          <span class="mini-btn">Comprar ahora</span>
+        </div>
+        <div class="products">
+          <div class="prod"><div class="img p1"></div><b>Pan de agua</b><span>$18.00</span></div>
+          <div class="prod"><div class="img p2"></div><b>Quesitos</b><span>$24.00</span></div>
+          <div class="prod"><div class="img p3"></div><b>Café</b><span>$12.00</span></div>
+        </div>
+      </div>
+      <div class="float-card fc-days">
+        <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+        <span>Lista en 7 días<small>de principio a fin</small></span>
+      </div>
+      <div class="float-card fc-lang">
+        <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4L3 21l1.2-4A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>
+        <span>En español<small>te acompaño paso a paso</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios" id="servicios">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Servicios</span>
+      <h2>Todo lo que tu tienda Shopify necesita, <em>en un solo lugar</em></h2>
+      <p>Trabajo solo con Shopify. No te entrego una plantilla y te dejo sola: te dejo la tienda funcionando y te enseño a usarla.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 4.5 4h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg></div>
+        <h3>Configuración de tu tienda Shopify</h3>
+        <p>Dejo tu tienda Shopify lista para vender: pagos, envíos, impuestos y los ajustes básicos, todo a tu nombre.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 9v11"/><path d="m14 13 2 2-2 2"/></svg></div>
+        <h3>Diseño y personalización del tema</h3>
+        <p>Adapto el tema de tu tienda Shopify con los colores y el estilo de tu negocio, y lo dejo bonito y fácil de usar desde el celular.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8l9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
+        <h3>Productos y colecciones</h3>
+        <p>Subo tus productos con fotos, precios y descripciones, y los organizo en colecciones para que tus clientes encuentren todo rápido.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+        <h3>Políticas y páginas</h3>
+        <p>Preparo las políticas de tu tienda y tus páginas, como Sobre nosotros, Contacto y Preguntas frecuentes.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h5a2 2 0 0 1 2 2V14M6.5 10v5a2 2 0 0 0 2 2H14"/></svg></div>
+        <h3>Apps y automatizaciones</h3>
+        <p>Instalo y configuro las apps de Shopify que tu tienda necesita y automatizo tareas repetitivas para ahorrarte tiempo.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.3-.6-.6-2.3 2.4-2.6Z"/></svg></div>
+        <h3>Arreglos y mantenimiento</h3>
+        <p>Corrijo lo que no funciona en tu tienda Shopify y, si quieres, la mantengo al día con cambios y actualizaciones.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>Cuatro pasos, <em>sin complicaciones</em></h2>
+      <p>Yo me encargo de la parte técnica. Tú solo me cuentas de tu negocio.</p>
+    </div>
+    <ol class="steps">
+      <li class="step"><h3>Hablamos</h3><p>Me escribes por email y me cuentas qué vendes y cómo te imaginas tu tienda.</p></li>
+      <li class="step"><h3>Empezamos</h3><p>Pagas el 50% para comenzar y me envías tus fotos, productos y logo si tienes.</p></li>
+      <li class="step"><h3>Armo tu tienda</h3><p>En 7 días diseño y configuro todo en Shopify: tema, productos, colecciones, pagos, envíos, páginas y políticas.</p></li>
+      <li class="step"><h3>Te la entrego</h3><p>La revisas, hago tu ronda de cambios, pagas el 50% restante y la tienda queda a tu nombre.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section class="precios" id="precios">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Precios</span>
+      <h2>Un precio claro, <em>sin letras pequeñas</em></h2>
+      <p>Sabes exactamente cuánto vas a pagar antes de empezar.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price main">
+        <span class="tag">Paquete principal</span>
+        <h3>Tienda Shopify lista en 7 días</h3>
+        <p class="sub">Para negocios que quieren vender en línea sin complicarse.</p>
+        <div class="amount"><b>$499</b><span>pago único</span></div>
+        <div class="pay-split">50% para empezar · 50% antes de entregar</div>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg>Diseño y personalización del tema, pensado para celular</li>
+          <li><svg><use href="#i-check"/></svg>Hasta 15 productos cargados y organizados en colecciones</li>
+          <li><svg><use href="#i-check"/></svg>Pagos y envíos configurados</li>
+          <li><svg><use href="#i-check"/></svg>Políticas y páginas de la tienda</li>
+          <li><svg><use href="#i-check"/></svg>Una ronda de cambios</li>
+        </ul>
+        <a class="btn btn-primary" href="mailto:nojkllc@gmail.com?subject=Quiero%20mi%20tienda%20Shopify"><svg><use href="#i-mail"/></svg>Quiero mi tienda</a>
+      </div>
+      <div class="price alt">
+        <span class="tag">Opcional</span>
+        <h3>Mantenimiento</h3>
+        <p class="sub">Arreglos, cambios y actualizaciones para que tu tienda Shopify siga al día.</p>
+        <div class="amount"><b>$79</b><span>/ mes</span></div>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg>Cambios y actualizaciones en tu tienda</li>
+          <li><svg><use href="#i-check"/></svg>Ayuda cuando algo no funciona</li>
+          <li><svg><use href="#i-check"/></svg>Soporte personal en español</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:nojkllc@gmail.com?subject=Pregunta%20sobre%20mantenimiento">Pregúntame por email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COSTOS CLAROS -->
+<section id="costos">
+  <div class="wrap">
+    <div class="costos-box">
+      <div>
+        <span class="eyebrow">Transparencia</span>
+        <h2>Costos claros, <em>desde el principio</em></h2>
+        <p class="intro">Algunas ofertas de tiendas "listas por $5" parecen baratas, pero después aparecen pagos que nadie te explicó. Aquí te digo todo antes de empezar, sin sorpresas.</p>
+        <div class="cost-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+          <span>Shopify y el dominio los pagas directo a ellos, a tu nombre. Así tu tienda siempre es tuya.</span>
+        </div>
+      </div>
+      <div class="cost-list">
+        <div class="cost-row">
+          <b>Mi trabajo</b>
+          <small>Diseño y configuración de tu tienda Shopify</small>
+          <div class="val">$499<small>una sola vez</small></div>
+        </div>
+        <div class="cost-row">
+          <b>Shopify</b>
+          <small>Lo pagas directo a Shopify</small>
+          <div class="val">~$39<small>al mes</small></div>
+        </div>
+        <div class="cost-row">
+          <b>Dominio</b>
+          <small>Tu dirección web, por ejemplo tutienda.com</small>
+          <div class="val">~$15<small>al año</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTAFOLIO -->
+<section id="portafolio" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Portafolio</span>
+      <h2>Ejemplos de tiendas, <em>muy pronto</em></h2>
+      <p>Estoy preparando ejemplos de tiendas Shopify para panaderías, salones y boutiques. Mientras tanto, escríbeme y te cuento cómo quedaría la tuya.</p>
+    </div>
+    <div class="pf-grid">
+      <div class="pf"><div class="thumb t1"><span class="badge">Próximamente</span>
+        <div class="mini"><div class="mini-top"></div><div class="mini-hero"></div><div class="mini-row"><i></i><i></i><i></i></div></div></div>
+        <div class="cap"><b>Panadería</b><span>Tienda Shopify · Próximamente</span></div></div>
+      <div class="pf"><div class="thumb t2"><span class="badge">Próximamente</span>
+        <div class="mini"><div class="mini-top"></div><div class="mini-hero"></div><div class="mini-row"><i></i><i></i><i></i></div></div></div>
+        <div class="cap"><b>Salón de belleza</b><span>Tienda Shopify · Próximamente</span></div></div>
+      <div class="pf"><div class="thumb t3"><span class="badge">Próximamente</span>
+        <div class="mini"><div class="mini-top"></div><div class="mini-hero"></div><div class="mini-row"><i></i><i></i><i></i></div></div></div>
+        <div class="cap"><b>Boutique</b><span>Tienda Shopify · Próximamente</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section class="sobre" id="sobre-mi">
+  <div class="wrap sobre-grid">
+    <div class="portrait" aria-hidden="true">
+      <div class="frame">
+        <span class="ini">NG</span>
+        <small>Ninoshka García<br>Kissimmee, FL</small>
+      </div>
+      <div class="seal">Boricua de corazón</div>
+    </div>
+    <div>
+      <span class="eyebrow">Sobre mí</span>
+      <h2>Hola, soy <em>Ninoshka</em></h2>
+      <p>Soy boricua y vivo en Kissimmee, Florida. Me encanta ayudar a pequeños negocios latinos a tener una tienda Shopify profesional y a vender en línea sin enredarse con la tecnología.</p>
+      <p>Trabajo contigo de persona a persona, en español, y te explico todo con calma: qué incluye, cuánto cuesta y qué sigue. Mi meta es que sientas que tu negocio está en buenas manos.</p>
+      <div class="sign">— Ninoshka</div>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section id="preguntas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que más me <em>preguntan</em></h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>¿Necesito saber usar Shopify?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">No. Yo dejo la tienda configurada y te enseño lo básico para que puedas manejarla. Si después necesitas ayuda, me escribes.</div>
+      </details>
+      <details>
+        <summary>¿Qué incluye el precio de $499?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">El diseño y la personalización del tema de tu tienda Shopify, hasta 15 productos organizados en colecciones, la configuración de pagos y envíos, las políticas y páginas de la tienda y una ronda de cambios.</div>
+      </details>
+      <details>
+        <summary>¿Hay costos aparte?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">Sí, y te los digo desde el principio: Shopify cuesta alrededor de $39 al mes y el dominio alrededor de $15 al año. Los dos los pagas directo a ellos, a tu nombre. Mi trabajo son $499 una sola vez.</div>
+      </details>
+      <details>
+        <summary>¿Cómo se paga?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">Pagas el 50% para empezar y el otro 50% antes de que te entregue la tienda.</div>
+      </details>
+      <details>
+        <summary>¿En cuánto tiempo está lista?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">En 7 días, contando desde que tengo tu información, tus productos y el primer pago.</div>
+      </details>
+      <details>
+        <summary>¿Qué es el mantenimiento de $79 al mes?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">Es opcional. Si lo quieres, te ayudo con cambios, actualizaciones y dudas después de entregarte la tienda.</div>
+      </details>
+      <details>
+        <summary>¿La tienda queda a mi nombre?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">Sí. La tienda y el dominio quedan a tu nombre, así que siempre son tuyos.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>¿Hablamos de <em style="color:#F8D9A8">tu tienda</em>?</h2>
+      <p>Escríbeme por email y te cuento cómo empezamos. Te respondo en español, con calma y sin compromiso.</p>
+      <a class="btn" href="mailto:nojkllc@gmail.com?subject=Quiero%20mi%20tienda%20Shopify"><svg><use href="#i-mail"/></svg>Escríbeme por email</a>
+      <div class="email-line"><a href="mailto:nojkllc@gmail.com">nojkllc@gmail.com</a></div>
+      <div class="meta">Kissimmee, Florida · Atención en español</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#inicio">
+      <span class="mark">n</span>
+      <span class="txt"><b>Ninoshka García</b><small>nojk · Shopify Partner</small></span>
+    </a>
+    <div class="links">
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Precios</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+      <a href="mailto:nojkllc@gmail.com">nojkllc@gmail.com</a>
+    </div>
+    <small>© 2026 Ninoshka García · Kissimmee, FL</small>
+  </div>
+</footer>
+
+
+</body>
+</html>
