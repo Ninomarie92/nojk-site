@@ -219,9 +219,14 @@ section{padding:72px 0}
 .sobre{background:var(--cream-2)}
 .sobre-grid{display:grid;gap:32px;align-items:center}
 .portrait{position:relative;max-width:360px;width:100%;margin:0 auto}
-.portrait .frame{aspect-ratio:4/5;border-radius:180px 180px 28px 28px;background:linear-gradient(160deg,var(--green),#3B6654);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;border:6px solid var(--white);box-shadow:var(--shadow);text-align:center;padding:20px}
-.portrait .frame .ini{font-family:var(--serif);font-style:italic;font-size:4.4rem;line-height:1;color:var(--gold)}
-.portrait .frame small{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75);font-weight:700}
+.portrait .frame{aspect-ratio:4/5;border-radius:180px 180px 28px 28px;background:linear-gradient(165deg,var(--green) 0%,#284B3E 58%,#3B6654 100%);display:flex;align-items:center;justify-content:center;border:6px solid var(--white);box-shadow:var(--shadow);overflow:hidden;position:relative;padding:0}
+.studio-illu{width:100%;height:100%;display:block}
+@keyframes fltY{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.studio-illu .flt{animation:fltY 4.6s ease-in-out infinite}
+.studio-illu .flt-2{animation-duration:5.2s;animation-delay:-1.4s}
+.studio-illu .flt-3{animation-duration:4.9s;animation-delay:-2.6s}
+.studio-illu .flt-4{animation-duration:5.5s;animation-delay:-0.8s}
+@media (prefers-reduced-motion:reduce){.studio-illu .flt{animation:none}}
 .sobre h2{font-size:clamp(2rem,5.2vw,3rem);margin:12px 0 16px}
 .sobre p{color:var(--ink-soft);font-size:1.05rem}
 .sobre p + p{margin-top:14px}
@@ -436,7 +441,7 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
     <ol class="steps">
       <li class="step"><h3>Hablamos</h3><p>Me escribes por email y me cuentas qué vendes y cómo te imaginas tu tienda.</p></li>
       <li class="step"><h3>Empezamos</h3><p>Pagas el 50% para comenzar y me envías tus fotos, productos y logo si tienes.</p></li>
-      <li class="step"><h3>Armo tu tienda</h3><p>En 7 días diseño y configuro todo en Shopify: tema, productos, colecciones, pagos, envíos, páginas y políticas.</p></li>
+      <li class="step"><h3>Armo tu tienda</h3><p>En 7 días dejo tu tienda lista en Shopify con tu estilo, catálogo, pagos y envíos funcionando.</p></li>
       <li class="step"><h3>Te la entrego</h3><p>La revisas, hago tu ronda de cambios, pagas el 50% restante y la tienda queda a tu nombre.</p></li>
     </ol>
   </div>
@@ -468,7 +473,6 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
           <li><svg><use href="#i-check"/></svg>Tú solo me das el nicho, el nombre de la tienda, tu logo si tienes uno, los colores y tu email</li>
         </ul>
         <p class="price-note">No incluye otros cambios personalizados. Esos cambios cuestan $45 la hora, o puedes pasar al paquete de $499.</p>
-        <p class="price-note">No incluye plan de Shopify ni dominio.</p>
         <p class="price-note"><b>Importante:</b> las ventas no están garantizadas y dependen de tu propio marketing.</p>
         <a class="btn btn-primary" href="mailto:nojkllc@gmail.com?subject=Quiero%20la%20tienda%20lista%20para%20empezar"><svg><use href="#i-mail"/></svg>Quiero la tienda lista</a>
       </div>
@@ -485,7 +489,6 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
           <li><svg><use href="#i-check"/></svg>Políticas y páginas de la tienda</li>
           <li><svg><use href="#i-check"/></svg>Una ronda de cambios</li>
         </ul>
-        <p class="price-note">No incluye plan de Shopify ni dominio.</p>
         <a class="btn btn-primary" href="mailto:nojkllc@gmail.com?subject=Quiero%20mi%20tienda%20Shopify"><svg><use href="#i-mail"/></svg>Quiero mi tienda</a>
       </div>
       <div class="price alt">
@@ -556,10 +559,148 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
 <!-- SOBRE MÍ -->
 <section class="sobre" id="sobre-mi">
   <div class="wrap sobre-grid">
-    <div class="portrait" aria-hidden="true">
+    <div class="portrait">
       <div class="frame">
-        <span class="ini">NG</span>
-        <small>Ninoshka García<br>Kissimmee, FL</small>
+        <svg class="studio-illu" viewBox="0 0 360 450" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de una tienda en línea en laptop y celular">
+          <defs>
+            <radialGradient id="illuGlow" cx="50%" cy="44%" r="54%">
+              <stop offset="0%" stop-color="#F5E6C4" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="#1E3B31" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="illuShadow" x="-15%" y="-15%" width="130%" height="135%">
+              <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#10211B" flood-opacity="0.34"/>
+            </filter>
+            <filter id="badgeShadow" x="-25%" y="-25%" width="150%" height="160%">
+              <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#10211B" flood-opacity="0.28"/>
+            </filter>
+          </defs>
+
+          <!-- Ambient glow & subtle arch rings -->
+          <rect width="360" height="450" fill="url(#illuGlow)"/>
+          <circle cx="180" cy="215" r="136" stroke="#F5E6C4" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="4 6"/>
+          <circle cx="180" cy="215" r="102" stroke="#D9A441" stroke-opacity="0.16" stroke-width="1"/>
+          <circle cx="84" cy="108" r="3" fill="#D9A441" opacity="0.65"/>
+          <circle cx="294" cy="148" r="2.5" fill="#F6E1D6" opacity="0.65"/>
+          <circle cx="56" cy="296" r="2.5" fill="#F5E6C4" opacity="0.55"/>
+
+          <!-- STYLIZED LAPTOP -->
+          <g filter="url(#illuShadow)">
+            <!-- Lid -->
+            <rect x="34" y="138" width="246" height="166" rx="14" fill="#142821" stroke="#3D6B5A" stroke-width="1.5"/>
+            <!-- Screen -->
+            <rect x="44" y="148" width="226" height="146" rx="8" fill="#FFFDF9"/>
+            <!-- Laptop base -->
+            <path d="M20 304h274a4 4 0 0 1 4 4v3a9 9 0 0 1-9 9H25a9 9 0 0 1-9-9v-3a4 4 0 0 1 4-4Z" fill="#EBDFCC"/>
+            <rect x="130" y="304" width="54" height="5" rx="2.5" fill="#C9B79E"/>
+
+            <!-- Store top bar -->
+            <rect x="44" y="148" width="226" height="22" rx="8" fill="#F4EBDD"/>
+            <rect x="44" y="162" width="226" height="8" fill="#F4EBDD"/>
+            <circle cx="58" cy="159" r="3.5" fill="#B9502F"/>
+            <rect x="68" y="156.5" width="38" height="5" rx="2.5" fill="#2A1E1A" opacity="0.22"/>
+            <rect x="150" y="155" width="66" height="8" rx="4" fill="#FFFDF9"/>
+            <!-- Mini cart icon in laptop header -->
+            <g transform="translate(242,152)" stroke="#1E3B31" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 2h2.2l1.6 7.2h7.6l1.4-5.2H4.2"/>
+              <circle cx="6.2" cy="12" r="1" fill="#1E3B31"/>
+              <circle cx="11.2" cy="12" r="1" fill="#1E3B31"/>
+            </g>
+            <circle cx="256" cy="154" r="3.2" fill="#B9502F"/>
+
+            <!-- Store hero banner -->
+            <rect x="54" y="178" width="206" height="52" rx="8" fill="#F6E1D6"/>
+            <rect x="64" y="188" width="56" height="5" rx="2.5" fill="#B9502F" opacity="0.45"/>
+            <rect x="64" y="198" width="96" height="7" rx="3.5" fill="#2A1E1A" opacity="0.72"/>
+            <!-- Comprar button -->
+            <rect x="64" y="211" width="54" height="13" rx="6.5" fill="#B9502F"/>
+            <text x="91" y="220" text-anchor="middle" fill="#FFFDF9" font-family="Manrope,system-ui,sans-serif" font-size="6.8" font-weight="700">Comprar</text>
+            <!-- Abstract banner graphic -->
+            <circle cx="226" cy="204" r="18" fill="#D9A441" opacity="0.32"/>
+            <rect x="215" y="193" width="22" height="22" rx="6" fill="#1E3B31" opacity="0.82"/>
+            <circle cx="226" cy="204" r="5" fill="#F5E6C4"/>
+
+            <!-- Abstract product cards row -->
+            <rect x="54" y="238" width="64" height="48" rx="7" fill="#FBF6EE" stroke="#EBDFCC" stroke-width="1"/>
+            <rect x="60" y="244" width="52" height="24" rx="5" fill="#F5E6C4"/>
+            <circle cx="86" cy="256" r="6" fill="#D9A441"/>
+            <rect x="60" y="273" width="32" height="4" rx="2" fill="#2A1E1A" opacity="0.35"/>
+            <rect x="60" y="280" width="18" height="3.5" rx="1.75" fill="#B9502F" opacity="0.7"/>
+
+            <rect x="125" y="238" width="64" height="48" rx="7" fill="#FBF6EE" stroke="#EBDFCC" stroke-width="1"/>
+            <rect x="131" y="244" width="52" height="24" rx="5" fill="#E3EDE8"/>
+            <rect x="150" y="250" width="14" height="12" rx="3" fill="#2C5244"/>
+            <rect x="131" y="273" width="36" height="4" rx="2" fill="#2A1E1A" opacity="0.35"/>
+            <rect x="131" y="280" width="20" height="3.5" rx="1.75" fill="#B9502F" opacity="0.7"/>
+
+            <rect x="196" y="238" width="64" height="48" rx="7" fill="#FBF6EE" stroke="#EBDFCC" stroke-width="1"/>
+            <rect x="202" y="244" width="52" height="24" rx="5" fill="#F6E1D6"/>
+            <path d="M222 262l6-12 6 12h-12Z" fill="#B9502F" opacity="0.75"/>
+            <rect x="202" y="273" width="28" height="4" rx="2" fill="#2A1E1A" opacity="0.35"/>
+            <rect x="202" y="280" width="16" height="3.5" rx="1.75" fill="#B9502F" opacity="0.7"/>
+          </g>
+
+          <!-- OVERLAPPING STYLIZED PHONE -->
+          <g filter="url(#illuShadow)">
+            <rect x="224" y="206" width="102" height="176" rx="20" fill="#142821" stroke="#D9A441" stroke-opacity="0.55" stroke-width="1.6"/>
+            <rect x="231" y="214" width="88" height="160" rx="14" fill="#FFFDF9"/>
+            <!-- Notch -->
+            <rect x="260" y="219" width="30" height="4.5" rx="2.25" fill="#1E3B31" opacity="0.22"/>
+            <!-- Phone header -->
+            <circle cx="244" cy="234" r="3" fill="#B9502F"/>
+            <rect x="252" y="232" width="32" height="4" rx="2" fill="#2A1E1A" opacity="0.25"/>
+            <g transform="translate(298,228)" stroke="#1E3B31" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 1.5h2l1.4 6h6.4l1.2-4.2H3.8"/>
+              <circle cx="5.4" cy="9.8" r="0.9" fill="#1E3B31"/>
+              <circle cx="9.6" cy="9.8" r="0.9" fill="#1E3B31"/>
+            </g>
+            <!-- Featured mobile product -->
+            <rect x="239" y="245" width="72" height="62" rx="10" fill="#F5E6C4"/>
+            <rect x="261" y="258" width="28" height="34" rx="7" fill="#1E3B31"/>
+            <path d="M268 258v-4a7 7 0 0 1 14 0v4" stroke="#1E3B31" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="275" cy="275" r="4.5" fill="#D9A441"/>
+            <!-- Abstract details -->
+            <rect x="239" y="315" width="54" height="5" rx="2.5" fill="#2A1E1A" opacity="0.65"/>
+            <rect x="239" y="325" width="34" height="4.5" rx="2.25" fill="#D9A441"/>
+            <!-- Mobile Comprar CTA -->
+            <rect x="239" y="340" width="72" height="22" rx="11" fill="#B9502F"/>
+            <text x="275" y="354" text-anchor="middle" fill="#FFFDF9" font-family="Manrope,system-ui,sans-serif" font-size="8.5" font-weight="700">Comprar</text>
+          </g>
+
+          <!-- FLOATING ICON 1: Shopping bag (top-left) -->
+          <g class="flt flt-1" filter="url(#badgeShadow)">
+            <rect x="50" y="64" width="52" height="52" rx="16" fill="#FBF6EE"/>
+            <g transform="translate(64,78)" stroke="#1E3B31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 7h14l1.2 13H3.8L5 7Z" fill="#F5E6C4"/>
+              <path d="M8.5 7V5.5a3.5 3.5 0 0 1 7 0V7"/>
+            </g>
+          </g>
+
+          <!-- FLOATING ICON 2: Checkmark (top-right) -->
+          <g class="flt flt-2" filter="url(#badgeShadow)">
+            <circle cx="272" cy="96" r="24" fill="#B9502F"/>
+            <path d="M262 96.5l6.5 6.5 13.5-14" stroke="#FFFDF9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+
+          <!-- FLOATING ICON 3: Card payment (bottom-left) -->
+          <g class="flt flt-3" filter="url(#badgeShadow)">
+            <rect x="54" y="338" width="108" height="48" rx="14" fill="#FFFDF9"/>
+            <rect x="66" y="350" width="32" height="24" rx="5" fill="#F6E1D6" stroke="#B9502F" stroke-width="1.6"/>
+            <rect x="66" y="356" width="32" height="4.5" fill="#B9502F"/>
+            <rect x="71" y="366" width="10" height="3" rx="1.5" fill="#D9A441"/>
+            <rect x="108" y="353" width="42" height="5.5" rx="2.75" fill="#1E3B31" opacity="0.75"/>
+            <rect x="108" y="364" width="28" height="4.5" rx="2.25" fill="#D9A441"/>
+          </g>
+
+          <!-- FLOATING ICON 4: Shipping box (top-center) -->
+          <g class="flt flt-4" filter="url(#badgeShadow)">
+            <circle cx="176" cy="72" r="24" fill="#F5E6C4"/>
+            <g transform="translate(164,60)" stroke="#1E3B31" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7L12 2.5Z" fill="#FFFDF9"/>
+              <path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/>
+              <path d="M7.8 4.8 16.2 9.2" stroke="#B9502F"/>
+            </g>
+          </g>
+        </svg>
       </div>
     </div>
     <div>
@@ -586,27 +727,11 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
       </details>
       <details>
         <summary>¿Cuál es la diferencia entre la tienda de $99 y la de $499?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">La tienda lista para empezar de $99 es una tienda de dropshipping ya diseñada, en un nicho que escoges de una lista corta, con unos 10 productos de proveedores que envían desde Estados Unidos, la app de dropshipping conectada y políticas básicas. Escoges el nicho entre Hogar, Mascotas, Belleza, Fitness, Bebés y Joyería, y solo me das el nicho, el nombre de la tienda, tu logo si tienes uno, los colores y tu email. El paquete de $499 es una tienda Shopify hecha para tu negocio: diseño y personalización del tema, hasta 15 productos tuyos, pagos y envíos configurados, políticas y páginas, y una ronda de cambios.</div>
+        <div class="ans">La de $99 es una tienda de dropshipping ya diseñada que personalizo con tu nombre, logo y colores. La de $499 se arma a tu medida con tus propios productos, pagos, envíos, páginas y una ronda de cambios.</div>
       </details>
       <details>
-        <summary>¿Puedo pedir cambios en la tienda de $99?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">Solo ajustes mínimos. Tú me das el nicho, el nombre de la tienda, tu logo si tienes uno, los colores y tu email, y eso es lo que ajusto. Cualquier otro cambio cuesta $45 la hora, o puedes pasar al paquete de $499. Las ventas no están garantizadas y dependen de tu propio marketing.</div>
-      </details>
-      <details>
-        <summary>¿Qué incluye el precio de $499?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">El diseño y la personalización del tema de tu tienda Shopify, hasta 15 productos organizados en colecciones, la configuración de pagos y envíos, las políticas y páginas de la tienda y una ronda de cambios.</div>
-      </details>
-      <details>
-        <summary>¿Hay costos aparte?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">Sí. El plan de Shopify y el dominio no están incluidos en el precio; yo te ayudo a activarlos. Mi trabajo es un solo pago: $99 o $499, según el paquete.</div>
-      </details>
-      <details>
-        <summary>¿Cómo se paga?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">Pagas el 50% para empezar y el otro 50% antes de que te entregue la tienda.</div>
-      </details>
-      <details>
-        <summary>¿En cuánto tiempo está lista?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">En 7 días, contando desde que tengo tu información, tus productos y el primer pago.</div>
+        <summary>¿Cómo funcionan los pagos y los tiempos de entrega?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">En el paquete de $499 pagas 50% al empezar y 50% antes de la entrega, y tu tienda queda lista en 7 días desde que recibo tu material y el primer pago. La tienda lista de $99 es pago único.</div>
       </details>
       <details>
         <summary>¿Qué es el mantenimiento de $79 al mes?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
