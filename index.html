@@ -245,6 +245,26 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
 .foot small{color:var(--ink-soft);font-size:.84rem}
 
 
+/* Paquete tienda lista */
+.price.start{box-shadow:0 30px 60px -30px rgba(0,0,0,.55);display:flex;flex-direction:column}
+.price.start .tag{background:var(--gold-soft);color:#7A5A12}
+.price.start .btn{margin-top:auto}
+.price.main{display:flex;flex-direction:column}
+.price.main .btn{margin-top:auto}
+.niches{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0}
+.niches li{background:var(--cream-2);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:.86rem;font-weight:700;color:var(--ink);line-height:1.3}
+.price-note{font-size:.88rem;color:var(--ink-soft);background:var(--cream-2);border-radius:12px;padding:12px 14px;margin:0 0 18px}
+.price-note + .price-note{margin-top:-8px}
+.price-note b{color:var(--ink)}
+@media (min-width:960px){
+  .price-grid{grid-template-columns:1fr 1.15fr;align-items:stretch}
+  .price.alt{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1.4fr auto;gap:8px 36px;align-items:center}
+  .price.alt .tag{grid-column:1;margin-bottom:10px}
+  .price.alt h3,.price.alt .sub,.price.alt .amount{grid-column:1}
+  .price.alt .checks{grid-column:2;grid-row:1 / span 4;margin:0;padding:0 0 0 28px;border-top:0;border-left:1px solid rgba(255,255,255,.16)}
+  .price.alt .btn{grid-column:3;grid-row:1 / span 4;width:auto;margin-top:0;white-space:nowrap}
+}
+
 @media (min-width:640px){
   .wrap{padding:0 28px}
   .svc-grid{grid-template-columns:repeat(2,1fr)}
@@ -414,10 +434,30 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Precios</span>
-      <h2>Un precio claro, <em>sin letras pequeñas</em></h2>
-      <p>Sabes exactamente cuánto vas a pagar antes de empezar.</p>
+      <h2>Precios claros, <em>sin letras pequeñas</em></h2>
+      <p>Escoge el paquete que va contigo. Sabes exactamente cuánto vas a pagar antes de empezar.</p>
     </div>
     <div class="price-grid">
+      <div class="price start">
+        <span class="tag">Para empezar</span>
+        <h3>Tienda lista para empezar</h3>
+        <p class="sub">Para quienes quieren tener su negocio en línea y no saben por dónde empezar: una tienda de dropshipping ya diseñada, en el nicho que escojas de esta lista:</p>
+        <ul class="niches" aria-label="Nichos disponibles">
+          <li>Hogar</li><li>Mascotas</li><li>Belleza</li><li>Fitness</li><li>Bebés</li><li>Joyería</li>
+        </ul>
+        <div class="amount"><b>$99</b><span>pago único</span></div>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg>Diseño de tienda ya listo</li>
+          <li><svg><use href="#i-check"/></svg>Unos 10 productos de proveedores que envían desde Estados Unidos</li>
+          <li><svg><use href="#i-check"/></svg>App de dropshipping conectada</li>
+          <li><svg><use href="#i-check"/></svg>Políticas básicas</li>
+          <li><svg><use href="#i-check"/></svg>La tienda se transfiere a tu nombre; tú pagas tu propio plan de Shopify</li>
+          <li><svg><use href="#i-check"/></svg>Tú solo me das el nicho, el nombre de la tienda, tu logo si tienes uno, los colores y tu email</li>
+        </ul>
+        <p class="price-note">No incluye otros cambios personalizados. Esos cambios cuestan $45 la hora, o puedes pasar al paquete de $499.</p>
+        <p class="price-note"><b>Importante:</b> las ventas no están garantizadas y dependen de tu propio marketing.</p>
+        <a class="btn btn-primary" href="mailto:nojkllc@gmail.com?subject=Quiero%20la%20tienda%20lista%20para%20empezar"><svg><use href="#i-mail"/></svg>Quiero la tienda lista</a>
+      </div>
       <div class="price main">
         <span class="tag">Paquete principal</span>
         <h3>Tienda Shopify lista en 7 días</h3>
@@ -539,12 +579,20 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
         <div class="ans">No. Yo dejo la tienda configurada y te enseño lo básico para que puedas manejarla. Si después necesitas ayuda, me escribes.</div>
       </details>
       <details>
+        <summary>¿Cuál es la diferencia entre la tienda de $99 y la de $499?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">La tienda lista para empezar de $99 es una tienda de dropshipping ya diseñada, en un nicho que escoges de una lista corta, con unos 10 productos de proveedores que envían desde Estados Unidos, la app de dropshipping conectada y políticas básicas. Escoges el nicho entre Hogar, Mascotas, Belleza, Fitness, Bebés y Joyería, y solo me das el nicho, el nombre de la tienda, tu logo si tienes uno, los colores y tu email. El paquete de $499 es una tienda Shopify hecha para tu negocio: diseño y personalización del tema, hasta 15 productos tuyos, pagos y envíos configurados, políticas y páginas, y una ronda de cambios.</div>
+      </details>
+      <details>
+        <summary>¿Puedo pedir cambios en la tienda de $99?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="ans">Solo ajustes mínimos. Tú me das el nicho, el nombre de la tienda, tu logo si tienes uno, los colores y tu email, y eso es lo que ajusto. Cualquier otro cambio cuesta $45 la hora, o puedes pasar al paquete de $499. Las ventas no están garantizadas y dependen de tu propio marketing.</div>
+      </details>
+      <details>
         <summary>¿Qué incluye el precio de $499?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
         <div class="ans">El diseño y la personalización del tema de tu tienda Shopify, hasta 15 productos organizados en colecciones, la configuración de pagos y envíos, las políticas y páginas de la tienda y una ronda de cambios.</div>
       </details>
       <details>
         <summary>¿Hay costos aparte?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">Sí, y te los digo desde el principio: Shopify cuesta alrededor de $39 al mes y el dominio alrededor de $15 al año. Los dos los pagas directo a ellos, a tu nombre. Mi trabajo son $499 una sola vez.</div>
+        <div class="ans">Sí, y te los digo desde el principio: Shopify cuesta alrededor de $39 al mes y el dominio alrededor de $15 al año. Los dos los pagas directo a ellos, a tu nombre. Mi trabajo es $99 una sola vez en la tienda lista para empezar, o $499 una sola vez en el paquete principal.</div>
       </details>
       <details>
         <summary>¿Cómo se paga?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
