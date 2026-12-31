@@ -178,11 +178,11 @@ section{padding:72px 0}
 .cost-row .val{grid-column:2;grid-row:1 / span 2;font-family:var(--serif);font-size:1.45rem;font-weight:550;text-align:right;white-space:nowrap}
 .cost-row .val small{display:block;font-family:var(--sans);font-weight:600;font-size:.78rem;color:var(--ink-soft)}
 .cost-explain{font-family:var(--sans);font-weight:600;font-size:.84rem;color:var(--ink-soft);letter-spacing:0}
+.cost-row.simple .val{grid-row:auto}
 .cost-approx{margin:14px 2px 0;font-size:.9rem;color:#5A4522}
 @media (max-width:639px){
-  .cost-row{grid-template-columns:1fr;gap:2px}
-  .cost-row .val{grid-column:1;grid-row:auto;text-align:left;margin-top:6px;font-size:1.3rem}
-  .cost-row .val small{display:inline;margin-left:8px}
+  .cost-row{gap:4px 10px;padding:16px 18px}
+  .cost-row .val{font-size:1.3rem}
 }
 .cost-note{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:.92rem;color:#5A4522}
 .cost-note svg{flex:none;width:20px;height:20px;margin-top:2px}
@@ -465,11 +465,11 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
           <li><svg><use href="#i-check"/></svg>Unos 10 productos de proveedores que envían desde Estados Unidos</li>
           <li><svg><use href="#i-check"/></svg>App de dropshipping conectada</li>
           <li><svg><use href="#i-check"/></svg>Políticas básicas</li>
-          <li><svg><use href="#i-check"/></svg>La tienda se transfiere a tu nombre; el plan de Shopify y el dominio los dejo listos yo, y tú los pagas directo a esas empresas</li>
+          <li><svg><use href="#i-check"/></svg>La tienda se transfiere a tu nombre</li>
           <li><svg><use href="#i-check"/></svg>Tú solo me das el nicho, el nombre de la tienda, tu logo si tienes uno, los colores y tu email</li>
         </ul>
         <p class="price-note">No incluye otros cambios personalizados. Esos cambios cuestan $45 la hora, o puedes pasar al paquete de $499.</p>
-        <p class="price-note"><b>No incluye el plan de Shopify ni el dominio.</b> Yo te los dejo listos; tú los pagas directo a ellos.</p>
+        <p class="price-note">No incluye plan de Shopify ni dominio.</p>
         <p class="price-note"><b>Importante:</b> las ventas no están garantizadas y dependen de tu propio marketing.</p>
         <a class="btn btn-primary" href="mailto:nojkllc@gmail.com?subject=Quiero%20la%20tienda%20lista%20para%20empezar"><svg><use href="#i-mail"/></svg>Quiero la tienda lista</a>
       </div>
@@ -486,7 +486,7 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
           <li><svg><use href="#i-check"/></svg>Políticas y páginas de la tienda</li>
           <li><svg><use href="#i-check"/></svg>Una ronda de cambios</li>
         </ul>
-        <p class="price-note"><b>No incluye el plan de Shopify ni el dominio.</b> Yo te los dejo listos; tú los pagas directo a ellos.</p>
+        <p class="price-note">No incluye plan de Shopify ni dominio.</p>
         <a class="btn btn-primary" href="mailto:nojkllc@gmail.com?subject=Quiero%20mi%20tienda%20Shopify"><svg><use href="#i-mail"/></svg>Quiero mi tienda</a>
       </div>
       <div class="price alt">
@@ -516,23 +516,20 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
         <p class="intro">Algunas ofertas de tiendas "listas por $5" parecen baratas, pero después aparecen pagos que nadie te explicó. Aquí te digo todo antes de empezar, sin sorpresas.</p>
       </div>
       <div class="cost-list">
-        <div class="cost-row">
+        <div class="cost-row simple">
           <b>Mi trabajo</b>
-          <small>Diseño y configuración de tu tienda Shopify</small>
-          <div class="val">$99 o $499<small>una sola vez</small></div>
+          <div class="val">$99 o $499<small>un solo pago</small></div>
         </div>
-        <div class="cost-row">
-          <b>Shopify <span class="cost-explain">(la plataforma donde vive tu tienda)</span></b>
-          <small>Yo te lo activo; lo pagas tú a Shopify cada mes</small>
-          <div class="val">Aparte<small>no es parte de mi pago</small></div>
+        <div class="cost-row simple">
+          <b>Shopify <span class="cost-explain">(plan mensual)</span></b>
+          <div class="val">Aparte</div>
         </div>
-        <div class="cost-row">
+        <div class="cost-row simple">
           <b>Dominio</b>
-          <small>Se compra dentro de Shopify; yo te ayudo. Lo pagas tú.</small>
-          <div class="val">Aparte<small>no es parte de mi pago</small></div>
+          <div class="val">Aparte</div>
         </div>
       </div>
-      <p class="cost-approx">Precios de Shopify y del dominio aproximados; pueden cambiar.</p>
+      <p class="cost-approx">Shopify y dominio no están incluidos; yo te ayudo a activarlos.</p>
     </div>
   </div>
 </section>
@@ -602,12 +599,8 @@ footer{padding:34px 0 40px;border-top:1px solid var(--line)}
         <div class="ans">El diseño y la personalización del tema de tu tienda Shopify, hasta 15 productos organizados en colecciones, la configuración de pagos y envíos, las políticas y páginas de la tienda y una ronda de cambios.</div>
       </details>
       <details>
-        <summary>¿Qué es Shopify?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">Es la plataforma donde vive tu tienda en línea: ahí están tus productos, pagos y pedidos. Yo la configuro por ti; tú pagas el plan mensual directo a Shopify.</div>
-      </details>
-      <details>
         <summary>¿Hay costos aparte?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="ans">Sí. Además de mi trabajo, están el plan de Shopify y el dominio. Yo te los dejo listos; tú los pagas directo a esas empresas, a tu nombre. Sus precios son aproximados y pueden cambiar, y ese dinero no me lo pagas a mí ni forma parte de mi pago. Mi trabajo es $99 una sola vez en la tienda lista para empezar, o $499 una sola vez en el paquete principal.</div>
+        <div class="ans">Sí. El plan de Shopify y el dominio no están incluidos en el precio; yo te ayudo a activarlos. Mi trabajo es un solo pago: $99 o $499, según el paquete.</div>
       </details>
       <details>
         <summary>¿Cómo se paga?<span class="plus"><svg><use href="#i-plus"/></svg></span></summary>
